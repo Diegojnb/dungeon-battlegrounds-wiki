@@ -12,3 +12,9 @@ Sitio estático en español, publicado en GitHub Pages: https://diegojnb.github.
 
 ## Republicar
 Subir los cambios a la rama `main` del repo `dungeon-battlegrounds-wiki`; Pages despliega desde `main` / `(root)`. Verificar la URL tras el despliegue.
+
+## Bilingüe ES/EN
+Ambas páginas tienen selector ES/EN en la navegación (sin recargar):
+`?lang=en`/`?lang=es` manda; si no, la preferencia guardada en
+localStorage; si no hay, el idioma del navegador. El compendio reutiliza
+el diccionario EN del juego (`idioma423_en.gd`).

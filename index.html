@@ -40,145 +40,181 @@ footer{border-top:2px solid var(--borde);padding:1.6rem 1rem;text-align:center;c
 a{color:var(--acento)}
 .carta img.esq,.esq{height:1.05em;width:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;width:auto;vertical-align:-.18em;margin:0 .12em}
 .novedad{padding:.55rem 1rem;margin-bottom:.5rem}
+
+.langsel{margin-left:auto;display:flex;gap:.25rem}
+.langsel button{background:var(--panel);color:var(--suave);border:1px solid var(--borde);border-radius:6px;padding:.25rem .6rem;font-weight:800;cursor:pointer;font:inherit}
+.langsel button[aria-pressed="true"]{background:var(--borde);color:#141414}
 </style>
 </head>
 <body>
 <header><nav>
 <span class="marca">DUNGEON BATTLEGROUNDS</span>
-<a href="#que-es">Qué es</a><a href="#razas">Razas</a><a href="#heroes">Héroes</a><a href="compendio.html">Compendio</a><a href="#forja">Forja</a>
-<a href="#novedades">Novedades</a><a href="#testers">Testers</a><a href="#privacidad">Privacidad</a>
-</nav></header>
+<a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
+<a href="#novedades" data-es="Novedades" data-en="News">Novedades</a><a href="#testers" data-es="Testers" data-en="Testers">Testers</a><a href="#privacidad" data-es="Privacidad" data-en="Privacy">Privacidad</a>
+<span class="langsel" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></nav></header>
 <main>
 <div class="hero">
 <h1>Dungeon Battlegrounds</h1>
-<p>El auto-battler de cartas que desciende a la mazmorra. Construye tu equipo de 5, elige tu ruta piso a piso y derrota al jefe final. Todo PvE, sin presión de otros jugadores.</p>
+<p data-es="El auto-battler de cartas que desciende a la mazmorra. Construye tu equipo de 5, elige tu ruta piso a piso y derrota al jefe final. Todo PvE, sin presión de otros jugadores." data-en="The card auto-battler that descends into the dungeon. Build your team of 5, choose your route floor by floor and defeat the final boss. All PvE, no pressure from other players.">El auto-battler de cartas que desciende a la mazmorra. Construye tu equipo de 5, elige tu ruta piso a piso y derrota al jefe final. Todo PvE, sin presión de otros jugadores.</p>
 <figure>
 <img src="img/expedicion-completada.jpg" alt="Expedición completada con Tobías y un equipo de Robots">
-<figcaption>Expedición completada de verdad: Tobías y su equipo Robot tras derrotar al jefe del piso 4.</figcaption>
+<figcaption data-es="Expedición completada de verdad: Tobías y su equipo Robot tras derrotar al jefe del piso 4." data-en="A real completed expedition: Tobías and his Robot team after defeating the floor 4 boss.">Expedición completada de verdad: Tobías y su equipo Robot tras derrotar al jefe del piso 4.</figcaption>
 </figure>
 </div>
 
 <section id="que-es">
-<h2>Qué es</h2>
-<p>Un <strong>auto-battler roguelike de mazmorra</strong>: compras cartas en la taberna, tres copias idénticas se fusionan siempre y automáticamente, montas sinergias de raza y ves el combate automático, mientras un mapa de salas distinto en cada partida te obliga a elegir ruta entre combates, élites, tiendas, eventos, cofres y descansos. Tienes 3 vidas por expedición y un jefe al final de cada piso.</p>
+<h2 data-es="Qué es" data-en="What it is">Qué es</h2>
+<p data-es="Un &lt;strong&gt;auto-battler roguelike de mazmorra&lt;/strong&gt;: compras cartas en la taberna, tres copias idénticas se fusionan siempre y automáticamente, montas sinergias de raza y ves el combate automático, mientras un mapa de salas distinto en cada partida te obliga a elegir ruta entre combates, élites, tiendas, eventos, cofres y descansos. Tienes 3 vidas por expedición y un jefe al final de cada piso." data-en="A &lt;strong&gt;dungeon roguelike auto-battler&lt;/strong&gt;: buy cards in the tavern, three identical copies always merge automatically, build race synergies and watch the automatic combat, while a room map that changes every run forces you to choose your route through combats, elites, shops, events, chests and rests. You have 3 lives per expedition and a boss at the end of each floor.">Un <strong>auto-battler roguelike de mazmorra</strong>: compras cartas en la taberna, tres copias idénticas se fusionan siempre y automáticamente, montas sinergias de raza y ves el combate automático, mientras un mapa de salas distinto en cada partida te obliga a elegir ruta entre combates, élites, tiendas, eventos, cofres y descansos. Tienes 3 vidas por expedición y un jefe al final de cada piso.</p>
 <div class="cifras">
-<div class="cifra"><b>15</b>héroes con árbol propio</div>
-<div class="cifra"><b>11</b>razas, 5 por partida</div>
-<div class="cifra"><b>359</b>cartas</div>
-<div class="cifra"><b>4</b>pisos con jefe propio</div>
+<div class="cifra" data-es="&lt;b&gt;15&lt;/b&gt;héroes con árbol propio" data-en="&lt;b&gt;15&lt;/b&gt;heroes with their own tree"><b>15</b>héroes con árbol propio</div>
+<div class="cifra" data-es="&lt;b&gt;11&lt;/b&gt;razas, 5 por partida" data-en="&lt;b&gt;11&lt;/b&gt;races, 5 per run"><b>11</b>razas, 5 por partida</div>
+<div class="cifra" data-es="&lt;b&gt;359&lt;/b&gt;cartas" data-en="&lt;b&gt;359&lt;/b&gt;cards"><b>359</b>cartas</div>
+<div class="cifra" data-es="&lt;b&gt;4&lt;/b&gt;pisos con jefe propio" data-en="&lt;b&gt;4&lt;/b&gt;floors with their own boss"><b>4</b>pisos con jefe propio</div>
 </div>
-<p>Cada expedición sortea 5 razas de las 11, así que ninguna partida se juega igual. Las cartas épicas y legendarias son el núcleo de cada build; las comunes y raras te ayudan a llegar a ellas. Se juega en apaisado, en móvil girado y en PC.</p>
+<p data-es="Cada expedición sortea 5 razas de las 11, así que ninguna partida se juega igual. Las cartas épicas y legendarias son el núcleo de cada build; las comunes y raras te ayudan a llegar a ellas. Se juega en apaisado, en móvil girado y en PC." data-en="Each expedition draws 5 of the 11 races, so no two runs play the same. Epic and legendary cards are the core of every build; commons and rares help you reach them. Played in landscape, on a rotated phone and on PC.">Cada expedición sortea 5 razas de las 11, así que ninguna partida se juega igual. Las cartas épicas y legendarias son el núcleo de cada build; las comunes y raras te ayudan a llegar a ellas. Se juega en apaisado, en móvil girado y en PC.</p>
 </section>
 
 <section id="razas">
-<h2>Las 11 razas</h2>
-<p>Cada raza gira en torno a sus palabras clave y sus legendarias las potencian. Esto es solo la esencia: el <a href="compendio.html">compendio completo</a> está en su propia página; en el juego se descubre jugando.</p>
+<h2 data-es="Las 11 razas" data-en="The 11 races">Las 11 razas</h2>
+<p data-es="Cada raza gira en torno a sus palabras clave y sus legendarias las potencian. Esto es solo la esencia: el &lt;a href=&quot;compendio.html&quot;&gt;compendio completo&lt;/a&gt; está en su propia página; en el juego se descubre jugando." data-en="Each race revolves around its keywords and its legendaries power them up. This is just the essence: the &lt;a href=&quot;compendio.html&quot;&gt;full compendium&lt;/a&gt; has its own page; in the game you discover it by playing.">Cada raza gira en torno a sus palabras clave y sus legendarias las potencian. Esto es solo la esencia: el <a href="compendio.html">compendio completo</a> está en su propia página; en el juego se descubre jugando.</p>
 <div class="razas">
-<div class="raza"><img src="img/humano.webp" alt="Logo Humano"><h3>Humano</h3><p>Gritos de batalla y Protección divina. Siempre presente.</p></div>
-<div class="raza"><img src="img/bestia.webp" alt="Logo Bestia"><h3>Bestia</h3><p>Bufos al atacar y Frenesí en grupo.</p></div>
-<div class="raza"><img src="img/robot.webp" alt="Logo Robot"><h3>Robot</h3><p>Magnético y recomposición: piezas que se fusionan en monstruos.</p></div>
-<div class="raza"><img src="img/no-muerto.webp" alt="Logo No-muerto"><h3>No-muerto</h3><p>Último aliento y Renacer: morir es parte del plan.</p></div>
-<div class="raza"><img src="img/planta.webp" alt="Logo Planta"><h3>Planta</h3><p>Espinas, Regeneración y Evolucionar con paciencia.</p></div>
-<div class="raza"><img src="img/demonio.webp" alt="Logo Demonio"><h3>Demonio</h3><p>Pactos +x/−y: más ataque a cambio de vida, pero el pacto nunca mata (mínimo 1 de vida).</p></div>
-<div class="raza"><img src="img/elemental.webp" alt="Logo Elemental"><h3>Elemental</h3><p>Hechizos, Congelar y Copiar.</p></div>
-<div class="raza"><img src="img/goblin.webp" alt="Logo Goblin"><h3>Goblin</h3><p>Destrucción y Perforante al explotar.</p></div>
-<div class="raza"><img src="img/dragon.webp" alt="Logo Dragón"><h3>Dragón</h3><p>Oro, Salpicadura y Gemas.</p></div>
-<div class="raza"><img src="img/elfo.webp" alt="Logo Elfo"><h3>Elfo</h3><p>Fin de combate y escudos para el débil.</p></div>
-<div class="raza"><img src="img/constructo.webp" alt="Logo Constructo"><h3>Constructo</h3><p>Escudos que pegan, Provocar y posición.</p></div>
+<div class="raza"><img src="img/humano.webp" alt="Logo Humano"><h3 data-es="Humano" data-en="Human">Humano</h3><p data-es="Gritos de batalla y Protección divina. Siempre presente." data-en="Battlecries and Divine Shield. Always present.">Gritos de batalla y Protección divina. Siempre presente.</p></div>
+<div class="raza"><img src="img/bestia.webp" alt="Logo Bestia"><h3 data-es="Bestia" data-en="Beast">Bestia</h3><p data-es="Bufos al atacar y Frenesí en grupo." data-en="Buffs on attack and group Windfury.">Bufos al atacar y Frenesí en grupo.</p></div>
+<div class="raza"><img src="img/robot.webp" alt="Logo Robot"><h3 data-es="Robot" data-en="Robot">Robot</h3><p data-es="Magnético y recomposición: piezas que se fusionan en monstruos." data-en="Magnetic and reassembly: pieces that merge into monsters.">Magnético y recomposición: piezas que se fusionan en monstruos.</p></div>
+<div class="raza"><img src="img/no-muerto.webp" alt="Logo No-muerto"><h3 data-es="No-muerto" data-en="Undead">No-muerto</h3><p data-es="Último aliento y Renacer: morir es parte del plan." data-en="Deathrattle and Reborn: dying is part of the plan.">Último aliento y Renacer: morir es parte del plan.</p></div>
+<div class="raza"><img src="img/planta.webp" alt="Logo Planta"><h3 data-es="Planta" data-en="Plant">Planta</h3><p data-es="Espinas, Regeneración y Evolucionar con paciencia." data-en="Thorns, Regeneration and patient Evolving.">Espinas, Regeneración y Evolucionar con paciencia.</p></div>
+<div class="raza"><img src="img/demonio.webp" alt="Logo Demonio"><h3 data-es="Demonio" data-en="Demon">Demonio</h3><p data-es="Pactos +x/−y: más ataque a cambio de vida, pero el pacto nunca mata (mínimo 1 de vida)." data-en="+x/−y pacts: more Attack in exchange for Health, but the pact never kills (minimum 1 Health).">Pactos +x/−y: más ataque a cambio de vida, pero el pacto nunca mata (mínimo 1 de vida).</p></div>
+<div class="raza"><img src="img/elemental.webp" alt="Logo Elemental"><h3 data-es="Elemental" data-en="Elemental">Elemental</h3><p data-es="Hechizos, Congelar y Copiar." data-en="Spells, Freeze and Copy.">Hechizos, Congelar y Copiar.</p></div>
+<div class="raza"><img src="img/goblin.webp" alt="Logo Goblin"><h3 data-es="Goblin" data-en="Goblin">Goblin</h3><p data-es="Destrucción y Perforante al explotar." data-en="Destruction and Piercing when they explode.">Destrucción y Perforante al explotar.</p></div>
+<div class="raza"><img src="img/dragon.webp" alt="Logo Dragón"><h3 data-es="Dragón" data-en="Dragon">Dragón</h3><p data-es="Oro, Salpicadura y Gemas." data-en="Gold, Splash and Gems.">Oro, Salpicadura y Gemas.</p></div>
+<div class="raza"><img src="img/elfo.webp" alt="Logo Elfo"><h3 data-es="Elfo" data-en="Elf">Elfo</h3><p data-es="Fin de combate y escudos para el débil." data-en="End of Combat and shields for the weak.">Fin de combate y escudos para el débil.</p></div>
+<div class="raza"><img src="img/constructo.webp" alt="Logo Constructo"><h3 data-es="Constructo" data-en="Construct">Constructo</h3><p data-es="Escudos que pegan, Provocar y posición." data-en="Shields that hit back, Taunt and positioning.">Escudos que pegan, Provocar y posición.</p></div>
 </div>
 </section>
 
 <section id="heroes">
-<h2>Los 15 héroes</h2>
-<p>Cada héroe tiene pasiva, habilidad cargable en combate y un árbol de 5 elecciones al subir de nivel. Algunos fuerzan una raza en la partida; otros dejan el camino abierto.</p>
+<h2 data-es="Los 15 héroes" data-en="The 15 heroes">Los 15 héroes</h2>
+<p data-es="Cada héroe tiene pasiva, habilidad cargable en combate y un árbol de 5 elecciones al subir de nivel. Algunos fuerzan una raza en la partida; otros dejan el camino abierto." data-en="Each hero has a passive, a chargeable combat ability and a tree of 5 choices as they level up. Some force a race into the run; others leave the path open.">Cada héroe tiene pasiva, habilidad cargable en combate y un árbol de 5 elecciones al subir de nivel. Algunos fuerzan una raza en la partida; otros dejan el camino abierto.</p>
 <ul class="heroes">
-<li><strong>Kael</strong> — Bestias que pegan en manada.</li>
-<li><strong>Tobías</strong> — Ingeniero de Robots magnéticos.</li>
-<li><strong>Morvain</strong> — No-muertos que renacen.</li>
-<li><strong>Rowan</strong> — Plantas que echan raíces.</li>
-<li><strong>Selene</strong> — Pactos demoníacos.</li>
-<li><strong>Elion</strong> — Elementales y hechizos.</li>
-<li><strong>Darío</strong> — Camino abierto.</li>
-<li><strong>Nyx</strong> — Primer golpe perforante.</li>
-<li><strong>Rurik</strong> — Camino abierto.</li>
-<li><strong>Aldric</strong> — Protección divina.</li>
-<li><strong>Pilla</strong> — Goblins que explotan.</li>
-<li><strong>Aurelia</strong> — Dragones y oro.</li>
-<li><strong>Sylwen</strong> — Elfos y escudos.</li>
-<li><strong>Basalto</strong> — Constructos muro.</li>
-<li><strong>Marla la Vengadora</strong> — Cada aliada caída enfurece a las demás.</li>
+<li data-es="&lt;strong&gt;Kael&lt;/strong&gt; — Bestias que pegan en manada." data-en="&lt;strong&gt;Kael&lt;/strong&gt; — Beasts that hit as a pack."><strong>Kael</strong> — Bestias que pegan en manada.</li>
+<li data-es="&lt;strong&gt;Tobías&lt;/strong&gt; — Ingeniero de Robots magnéticos." data-en="&lt;strong&gt;Tobías&lt;/strong&gt; — Engineer of magnetic Robots."><strong>Tobías</strong> — Ingeniero de Robots magnéticos.</li>
+<li data-es="&lt;strong&gt;Morvain&lt;/strong&gt; — No-muertos que renacen." data-en="&lt;strong&gt;Morvain&lt;/strong&gt; — Undead that are reborn."><strong>Morvain</strong> — No-muertos que renacen.</li>
+<li data-es="&lt;strong&gt;Rowan&lt;/strong&gt; — Plantas que echan raíces." data-en="&lt;strong&gt;Rowan&lt;/strong&gt; — Plants that take root."><strong>Rowan</strong> — Plantas que echan raíces.</li>
+<li data-es="&lt;strong&gt;Selene&lt;/strong&gt; — Pactos demoníacos." data-en="&lt;strong&gt;Selene&lt;/strong&gt; — Demonic pacts."><strong>Selene</strong> — Pactos demoníacos.</li>
+<li data-es="&lt;strong&gt;Elion&lt;/strong&gt; — Elementales y hechizos." data-en="&lt;strong&gt;Elion&lt;/strong&gt; — Elementals and spells."><strong>Elion</strong> — Elementales y hechizos.</li>
+<li data-es="&lt;strong&gt;Darío&lt;/strong&gt; — Camino abierto." data-en="&lt;strong&gt;Darío&lt;/strong&gt; — Open path."><strong>Darío</strong> — Camino abierto.</li>
+<li data-es="&lt;strong&gt;Nyx&lt;/strong&gt; — Primer golpe perforante." data-en="&lt;strong&gt;Nyx&lt;/strong&gt; — Piercing first strike."><strong>Nyx</strong> — Primer golpe perforante.</li>
+<li data-es="&lt;strong&gt;Rurik&lt;/strong&gt; — Camino abierto." data-en="&lt;strong&gt;Rurik&lt;/strong&gt; — Open path."><strong>Rurik</strong> — Camino abierto.</li>
+<li data-es="&lt;strong&gt;Aldric&lt;/strong&gt; — Protección divina." data-en="&lt;strong&gt;Aldric&lt;/strong&gt; — Divine Shield."><strong>Aldric</strong> — Protección divina.</li>
+<li data-es="&lt;strong&gt;Pilla&lt;/strong&gt; — Goblins que explotan." data-en="&lt;strong&gt;Pilla&lt;/strong&gt; — Goblins that explode."><strong>Pilla</strong> — Goblins que explotan.</li>
+<li data-es="&lt;strong&gt;Aurelia&lt;/strong&gt; — Dragones y oro." data-en="&lt;strong&gt;Aurelia&lt;/strong&gt; — Dragons and gold."><strong>Aurelia</strong> — Dragones y oro.</li>
+<li data-es="&lt;strong&gt;Sylwen&lt;/strong&gt; — Elfos y escudos." data-en="&lt;strong&gt;Sylwen&lt;/strong&gt; — Elves and shields."><strong>Sylwen</strong> — Elfos y escudos.</li>
+<li data-es="&lt;strong&gt;Basalto&lt;/strong&gt; — Constructos muro." data-en="&lt;strong&gt;Basalto&lt;/strong&gt; — Wall Constructs."><strong>Basalto</strong> — Constructos muro.</li>
+<li data-es="&lt;strong&gt;Marla la Vengadora&lt;/strong&gt; — Cada aliada caída enfurece a las demás." data-en="&lt;strong&gt;Marla the Avenger&lt;/strong&gt; — Every fallen ally enrages the rest."><strong>Marla la Vengadora</strong> — Cada aliada caída enfurece a las demás.</li>
 </ul>
 </section>
 
 <section id="forja">
-<h2>La Forja</h2>
-<p>Entre expediciones, las <strong>esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"></strong> que ganas jugando se gastan en la Forja. Dentro de una expedición solo hay oro; las esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> son la moneda permanente.</p>
-<h3>Desbloquear héroes</h3>
-<p>Seis héroes están disponibles desde el principio: Darío, Elion, Nyx, Aldric, Kael y Rurik. Los otros nueve se desbloquean para siempre con esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">: Morvain <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">300, Rowan <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">900, Pilla <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.350, Tobías y Sylwen <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.650, Basalto <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.950, Aurelia <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.100, Selene <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.400 y Marla <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.700. Total de desbloqueos: <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">15.000. Detalle de cada héroe en el <a href="compendio.html#heroes">compendio</a>.</p>
-<h3>Niveles</h3>
-<p>Cada héroe sube hasta el nivel 10 por <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">4.500 en total (150 / 200 / 250 / 350 / 500 / 600 / 700 / 850 / 900 por nivel). En los niveles 2, 4, 6, 8 y 10 elige en su árbol; lo elegido vale para esa expedición. Plantel completo al máximo: <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">82.500.</p>
-<h3>Reset</h3>
-<p>En la Forja puedes devolver las esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> gastadas en niveles para reasignarlas: los héroes desbloqueados se quedan para siempre, solo vuelven las de los niveles. Máximo 3 resets. Si tienes una expedición en curso, se pierde al resetear (el juego avisa antes).</p>
-<h3>Tienda</h3>
-<p>La TIENDA está en la portada, fuera de la Forja. Hoy es un escaparate <strong>PRONTO</strong>, sin compra activa: vídeo recompensa opcional una vez al día por 50 <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">, reclamarlas sin vídeo por 1 € una sola vez y para siempre, pack de <strong>marcos de carta</strong> visibles en partida y pase de 4,99 € con marcos y el diario sin vídeo. Sin vender poder ni energía.</p>
+<h2 data-es="La Forja" data-en="The Forge">La Forja</h2>
+<p data-es="Entre expediciones, las &lt;strong&gt;esquirlas &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;&lt;/strong&gt; que ganas jugando se gastan en la Forja. Dentro de una expedición solo hay oro; las esquirlas &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt; son la moneda permanente." data-en="Between expeditions, the &lt;strong&gt;shards &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;&lt;/strong&gt; you earn by playing are spent in the Forge. Inside an expedition there is only gold; shards &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt; are the permanent currency.">Entre expediciones, las <strong>esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"></strong> que ganas jugando se gastan en la Forja. Dentro de una expedición solo hay oro; las esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> son la moneda permanente.</p>
+<h3 data-es="Desbloquear héroes" data-en="Unlocking heroes">Desbloquear héroes</h3>
+<p data-es="Seis héroes están disponibles desde el principio: Darío, Elion, Nyx, Aldric, Kael y Rurik. Los otros nueve se desbloquean para siempre con esquirlas &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;: Morvain &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;300, Rowan &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;900, Pilla &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;1.350, Tobías y Sylwen &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;1.650, Basalto &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;1.950, Aurelia &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;2.100, Selene &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;2.400 y Marla &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;2.700. Total de desbloqueos: &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;15.000. Detalle de cada héroe en el &lt;a href=&quot;compendio.html#heroes&quot;&gt;compendio&lt;/a&gt;." data-en="Six heroes are available from the start: Darío, Elion, Nyx, Aldric, Kael and Rurik. The other nine unlock forever with shards &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;: Morvain &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;300, Rowan &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;900, Pilla &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;1,350, Tobías and Sylwen &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;1,650, Basalto &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;1,950, Aurelia &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;2,100, Selene &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;2,400 and Marla &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;2,700. Total unlocks: &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;15,000. Details of each hero in the &lt;a href=&quot;compendio.html#heroes&quot;&gt;compendium&lt;/a&gt;.">Seis héroes están disponibles desde el principio: Darío, Elion, Nyx, Aldric, Kael y Rurik. Los otros nueve se desbloquean para siempre con esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">: Morvain <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">300, Rowan <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">900, Pilla <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.350, Tobías y Sylwen <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.650, Basalto <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">1.950, Aurelia <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.100, Selene <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.400 y Marla <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">2.700. Total de desbloqueos: <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">15.000. Detalle de cada héroe en el <a href="compendio.html#heroes">compendio</a>.</p>
+<h3 data-es="Niveles" data-en="Levels">Niveles</h3>
+<p data-es="Cada héroe sube hasta el nivel 10 por &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;4.500 en total (150 / 200 / 250 / 350 / 500 / 600 / 700 / 850 / 900 por nivel). En los niveles 2, 4, 6, 8 y 10 elige en su árbol; lo elegido vale para esa expedición. Plantel completo al máximo: &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;82.500." data-en="Each hero levels up to level 10 for &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;4,500 in total (150 / 200 / 250 / 350 / 500 / 600 / 700 / 850 / 900 per level). At levels 2, 4, 6, 8 and 10 they choose in their tree; the choice applies to that expedition. Full roster at maximum: &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;82,500.">Cada héroe sube hasta el nivel 10 por <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">4.500 en total (150 / 200 / 250 / 350 / 500 / 600 / 700 / 850 / 900 por nivel). En los niveles 2, 4, 6, 8 y 10 elige en su árbol; lo elegido vale para esa expedición. Plantel completo al máximo: <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">82.500.</p>
+<h3 data-es="Reset" data-en="Reset">Reset</h3>
+<p data-es="En la Forja puedes devolver las esquirlas &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt; gastadas en niveles para reasignarlas: los héroes desbloqueados se quedan para siempre, solo vuelven las de los niveles. Máximo 3 resets. Si tienes una expedición en curso, se pierde al resetear (el juego avisa antes)." data-en="In the Forge you can refund the shards &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt; spent on levels to reassign them: unlocked heroes stay forever, only the level shards come back. Maximum 3 resets. If you have an expedition in progress, it is lost when you reset (the game warns you first).">En la Forja puedes devolver las esquirlas <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> gastadas en niveles para reasignarlas: los héroes desbloqueados se quedan para siempre, solo vuelven las de los niveles. Máximo 3 resets. Si tienes una expedición en curso, se pierde al resetear (el juego avisa antes).</p>
+<h3 data-es="Tienda" data-en="Shop">Tienda</h3>
+<p data-es="La TIENDA está en la portada, fuera de la Forja. Hoy es un escaparate &lt;strong&gt;PRONTO&lt;/strong&gt;, sin compra activa: vídeo recompensa opcional una vez al día por 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt;, reclamarlas sin vídeo por 1 € una sola vez y para siempre, pack de &lt;strong&gt;marcos de carta&lt;/strong&gt; visibles en partida y pase de 4,99 € con marcos y el diario sin vídeo. Sin vender poder ni energía." data-en="The SHOP is on the home screen, outside the Forge. Today it is a &lt;strong&gt;COMING SOON&lt;/strong&gt; showcase, with no active purchase: an optional rewarded video once a day for 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt;, claiming them without the video for €1 once and forever, a pack of &lt;strong&gt;card frames&lt;/strong&gt; visible in game and a €4.99 pass with frames and the daily claim without video. No selling power or energy.">La TIENDA está en la portada, fuera de la Forja. Hoy es un escaparate <strong>PRONTO</strong>, sin compra activa: vídeo recompensa opcional una vez al día por 50 <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas">, reclamarlas sin vídeo por 1 € una sola vez y para siempre, pack de <strong>marcos de carta</strong> visibles en partida y pase de 4,99 € con marcos y el diario sin vídeo. Sin vender poder ni energía.</p>
 <div class="razas">
-<div class="raza"><img src="img/marcos/marco-almenas.webp" alt="Marco Almenas" style="width:120px;height:120px"><h3>Marco Almenas</h3></div>
-<div class="raza"><img src="img/marcos/marco-puerta.webp" alt="Marco Puerta" style="width:120px;height:120px"><h3>Marco Puerta</h3></div>
-<div class="raza"><img src="img/marcos/marco-reja.webp" alt="Marco Reja" style="width:120px;height:120px"><h3>Marco Reja</h3></div>
+<div class="raza"><img src="img/marcos/marco-almenas.webp" alt="Marco Almenas" style="width:120px;height:120px"><h3 data-es="Marco Almenas" data-en="Battlements Frame">Marco Almenas</h3></div>
+<div class="raza"><img src="img/marcos/marco-puerta.webp" alt="Marco Puerta" style="width:120px;height:120px"><h3 data-es="Marco Puerta" data-en="Door Frame">Marco Puerta</h3></div>
+<div class="raza"><img src="img/marcos/marco-reja.webp" alt="Marco Reja" style="width:120px;height:120px"><h3 data-es="Marco Reja" data-en="Gate Frame">Marco Reja</h3></div>
 </div>
 </section>
 
 <section id="novedades">
-<h2>Novedades</h2>
-<p class="novedad"><strong>v0.427 — English events, combat, spells, relics, gems, oaths and contracts</strong></p>
-<p class="novedad"><strong>v0.426 — Frames fit inside the card; English heroes and trees</strong></p>
-<p class="novedad"><strong>v0.425 — English, second batch: all 359 cards (names, effects and synergies)</strong></p>
-<p class="novedad"><strong>v0.424 — Cosmetic frames no longer cover the info plates</strong></p>
-<p class="novedad"><strong>v0.423 — English in Settings (first batch: menu, settings, map, Forge and Shop)</strong></p>
-<p class="novedad"><strong>v0.422 — Códigos canjeables renovados en Ajustes</strong></p>
-<p class="novedad"><strong>v0.421 — Pistas de primera vez con velo y botones deshabilitados más legibles</strong></p>
-<p class="novedad"><strong>v0.420 — Doble toque y elecciones pendientes, más seguros</strong></p>
-<p class="novedad"><strong>v0.419 — Materiales de prueba listos y paquete ligero</strong></p>
-<p class="novedad"><strong>v0.418 — Preparación de la prueba cerrada</strong></p>
-<p class="novedad"><strong>v0.417 — Aviso Magnético en carta grande, comprobado línea a línea</strong></p>
-<p class="novedad"><strong>v0.416 — Texto grande sin apretar el aviso Magnético</strong></p>
-<p class="novedad"><strong>v0.415 — Magnético grande en carta pequeña</strong></p>
-<p class="novedad"><strong>v0.414 — Cartas pequeñas que se leen enteras</strong></p>
-<p class="novedad"><strong>v0.413 — En combate, nada tapa nada</strong></p>
-<p class="novedad"><strong>v0.412 — Detalles que se leen y se tocan mejor</strong></p>
-<p class="novedad"><strong>v0.411 — Taberna y mapa más claros</strong></p>
-<p class="novedad"><strong>v0.408 — Una sola serie de arte en las 359 cartas</strong></p>
-<p class="novedad"><strong>v0.407 — Bestias, Constructos y Elementales con cara nueva</strong></p>
-<p class="novedad"><strong>v0.406 — Dragones distinguibles</strong></p>
-<p class="novedad"><strong>v0.405 — Juramento opcional, Magnético a tu elección y marcos</strong></p>
-<p class="novedad"><strong>v0.404 — Tienda en portada</strong></p>
-<p class="novedad"><strong>v0.403 — Click, intro y pactos claros</strong></p>
-<p class="novedad"><strong>v0.402 — Legendarias núcleo y dificultad</strong></p>
-<p class="novedad"><strong>v0.401 — Informe de error</strong></p>
-<p class="novedad"><strong>v0.400 — Tienda y beta</strong></p>
-<p class="novedad"><strong>v0.399 — Paneles claros</strong></p>
-<p class="novedad"><strong>v0.398 — Códigos</strong></p>
-<p class="novedad"><strong>v0.397 — Eventos justos</strong></p>
-<p class="novedad"><strong>v0.396 — Cartas núcleo</strong></p>
+<h2 data-es="Novedades" data-en="News">Novedades</h2>
+<p class="novedad" data-es="&lt;strong&gt;v0.427 — Eventos, combate, hechizos, reliquias, gemas, juramentos y contratos en inglés&lt;/strong&gt;" data-en="&lt;strong&gt;v0.427 — English events, combat, spells, relics, gems, oaths and contracts&lt;/strong&gt;"><strong>v0.427 — Eventos, combate, hechizos, reliquias, gemas, juramentos y contratos en inglés</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.426 — Marcos dentro de la carta; héroes y árboles en inglés&lt;/strong&gt;" data-en="&lt;strong&gt;v0.426 — Frames fit inside the card; English heroes and trees&lt;/strong&gt;"><strong>v0.426 — Marcos dentro de la carta; héroes y árboles en inglés</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.425 — Inglés, segunda tanda: las 359 cartas (nombres, efectos y sinergias)&lt;/strong&gt;" data-en="&lt;strong&gt;v0.425 — English, second batch: all 359 cards (names, effects and synergies)&lt;/strong&gt;"><strong>v0.425 — Inglés, segunda tanda: las 359 cartas (nombres, efectos y sinergias)</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.424 — Los marcos cosméticos ya no tapan las placas de información&lt;/strong&gt;" data-en="&lt;strong&gt;v0.424 — Cosmetic frames no longer cover the info plates&lt;/strong&gt;"><strong>v0.424 — Los marcos cosméticos ya no tapan las placas de información</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.423 — Inglés en Ajustes (primera tanda: menú, ajustes, mapa, Forja y Tienda)&lt;/strong&gt;" data-en="&lt;strong&gt;v0.423 — English in Settings (first batch: menu, settings, map, Forge and Shop)&lt;/strong&gt;"><strong>v0.423 — Inglés en Ajustes (primera tanda: menú, ajustes, mapa, Forja y Tienda)</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.422 — Códigos canjeables renovados en Ajustes&lt;/strong&gt;" data-en="&lt;strong&gt;v0.422 — Redeemable codes refreshed in Settings&lt;/strong&gt;"><strong>v0.422 — Códigos canjeables renovados en Ajustes</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.421 — Pistas de primera vez con velo y botones deshabilitados más legibles&lt;/strong&gt;" data-en="&lt;strong&gt;v0.421 — First-time hints with a veil and clearer disabled buttons&lt;/strong&gt;"><strong>v0.421 — Pistas de primera vez con velo y botones deshabilitados más legibles</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.420 — Doble toque y elecciones pendientes, más seguros&lt;/strong&gt;" data-en="&lt;strong&gt;v0.420 — Double taps and pending choices, safer&lt;/strong&gt;"><strong>v0.420 — Doble toque y elecciones pendientes, más seguros</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.419 — Materiales de prueba listos y paquete ligero&lt;/strong&gt;" data-en="&lt;strong&gt;v0.419 — Test materials ready and a lighter package&lt;/strong&gt;"><strong>v0.419 — Materiales de prueba listos y paquete ligero</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.418 — Preparación de la prueba cerrada&lt;/strong&gt;" data-en="&lt;strong&gt;v0.418 — Preparing the closed test&lt;/strong&gt;"><strong>v0.418 — Preparación de la prueba cerrada</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.417 — Aviso Magnético en carta grande, comprobado línea a línea&lt;/strong&gt;" data-en="&lt;strong&gt;v0.417 — Magnetic warning on the big card, checked line by line&lt;/strong&gt;"><strong>v0.417 — Aviso Magnético en carta grande, comprobado línea a línea</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.416 — Texto grande sin apretar el aviso Magnético&lt;/strong&gt;" data-en="&lt;strong&gt;v0.416 — Big text without squeezing the Magnetic warning&lt;/strong&gt;"><strong>v0.416 — Texto grande sin apretar el aviso Magnético</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.415 — Magnético grande en carta pequeña&lt;/strong&gt;" data-en="&lt;strong&gt;v0.415 — Big Magnetic on the small card&lt;/strong&gt;"><strong>v0.415 — Magnético grande en carta pequeña</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.414 — Cartas pequeñas que se leen enteras&lt;/strong&gt;" data-en="&lt;strong&gt;v0.414 — Small cards you can read in full&lt;/strong&gt;"><strong>v0.414 — Cartas pequeñas que se leen enteras</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.413 — En combate, nada tapa nada&lt;/strong&gt;" data-en="&lt;strong&gt;v0.413 — In combat, nothing covers anything&lt;/strong&gt;"><strong>v0.413 — En combate, nada tapa nada</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.412 — Detalles que se leen y se tocan mejor&lt;/strong&gt;" data-en="&lt;strong&gt;v0.412 — Details that read and tap better&lt;/strong&gt;"><strong>v0.412 — Detalles que se leen y se tocan mejor</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.411 — Taberna y mapa más claros&lt;/strong&gt;" data-en="&lt;strong&gt;v0.411 — Clearer tavern and map&lt;/strong&gt;"><strong>v0.411 — Taberna y mapa más claros</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.408 — Una sola serie de arte en las 359 cartas&lt;/strong&gt;" data-en="&lt;strong&gt;v0.408 — One art series across all 359 cards&lt;/strong&gt;"><strong>v0.408 — Una sola serie de arte en las 359 cartas</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.407 — Bestias, Constructos y Elementales con cara nueva&lt;/strong&gt;" data-en="&lt;strong&gt;v0.407 — Beasts, Constructs and Elementals with new faces&lt;/strong&gt;"><strong>v0.407 — Bestias, Constructos y Elementales con cara nueva</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.406 — Dragones distinguibles&lt;/strong&gt;" data-en="&lt;strong&gt;v0.406 — Dragons you can tell apart&lt;/strong&gt;"><strong>v0.406 — Dragones distinguibles</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.405 — Juramento opcional, Magnético a tu elección y marcos&lt;/strong&gt;" data-en="&lt;strong&gt;v0.405 — Optional oath, Magnetic your way, and frames&lt;/strong&gt;"><strong>v0.405 — Juramento opcional, Magnético a tu elección y marcos</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.404 — Tienda en portada&lt;/strong&gt;" data-en="&lt;strong&gt;v0.404 — Shop on the home screen&lt;/strong&gt;"><strong>v0.404 — Tienda en portada</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.403 — Click, intro y pactos claros&lt;/strong&gt;" data-en="&lt;strong&gt;v0.403 — Click, intro and clear pacts&lt;/strong&gt;"><strong>v0.403 — Click, intro y pactos claros</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.402 — Legendarias núcleo y dificultad&lt;/strong&gt;" data-en="&lt;strong&gt;v0.402 — Core legendaries and difficulty&lt;/strong&gt;"><strong>v0.402 — Legendarias núcleo y dificultad</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.401 — Informe de error&lt;/strong&gt;" data-en="&lt;strong&gt;v0.401 — Error report&lt;/strong&gt;"><strong>v0.401 — Informe de error</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.400 — Tienda y beta&lt;/strong&gt;" data-en="&lt;strong&gt;v0.400 — Shop and beta&lt;/strong&gt;"><strong>v0.400 — Tienda y beta</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.399 — Paneles claros&lt;/strong&gt;" data-en="&lt;strong&gt;v0.399 — Clear panels&lt;/strong&gt;"><strong>v0.399 — Paneles claros</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.398 — Códigos&lt;/strong&gt;" data-en="&lt;strong&gt;v0.398 — Codes&lt;/strong&gt;"><strong>v0.398 — Códigos</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.397 — Eventos justos&lt;/strong&gt;" data-en="&lt;strong&gt;v0.397 — Fair events&lt;/strong&gt;"><strong>v0.397 — Eventos justos</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.396 — Cartas núcleo&lt;/strong&gt;" data-en="&lt;strong&gt;v0.396 — Core cards&lt;/strong&gt;"><strong>v0.396 — Cartas núcleo</strong></p>
 </section>
 
 <section id="testers">
-<h2>Buscamos testers</h2>
-<p>Antes de publicar en Google Play haremos una <strong>prueba cerrada con 12 personas durante 14 días</strong>. No hace falta jugar cada día: basta estar inscrito, probar alguna expedición y contarnos los fallos. El propio juego ya tiene un botón INFORME DE ERROR en Ajustes &gt; DATOS: guarda y copia un resumen con la versión y la semilla de la partida, sin datos personales, para pegarlo donde nos escribas.</p>
-<p>Buscamos 15-18 personas con Android para cubrir bajas. Si te apetece, el enlace de inscripción aparecerá aquí en cuanto la prueba esté creada:</p>
+<h2 data-es="Buscamos testers" data-en="We are looking for testers">Buscamos testers</h2>
+<p data-es="Antes de publicar en Google Play haremos una &lt;strong&gt;prueba cerrada con 12 personas durante 14 días&lt;/strong&gt;. No hace falta jugar cada día: basta estar inscrito, probar alguna expedición y contarnos los fallos. El propio juego ya tiene un botón INFORME DE ERROR en Ajustes &amp;gt; DATOS: guarda y copia un resumen con la versión y la semilla de la partida, sin datos personales, para pegarlo donde nos escribas." data-en="Before launching on Google Play we will run a &lt;strong&gt;closed test with 12 people for 14 days&lt;/strong&gt;. You do not need to play every day: just stay enrolled, try a few expeditions and tell us about the bugs. The game itself already has an ERROR REPORT button in Settings &amp;gt; DATA: it saves and copies a summary with the version and the run seed, with no personal data, to paste wherever you write to us.">Antes de publicar en Google Play haremos una <strong>prueba cerrada con 12 personas durante 14 días</strong>. No hace falta jugar cada día: basta estar inscrito, probar alguna expedición y contarnos los fallos. El propio juego ya tiene un botón INFORME DE ERROR en Ajustes &gt; DATOS: guarda y copia un resumen con la versión y la semilla de la partida, sin datos personales, para pegarlo donde nos escribas.</p>
+<p data-es="Buscamos 15-18 personas con Android para cubrir bajas. Si te apetece, el enlace de inscripción aparecerá aquí en cuanto la prueba esté creada:" data-en="We are looking for 15-18 people with Android to cover dropouts. If you are up for it, the sign-up link will appear here as soon as the test is created:">Buscamos 15-18 personas con Android para cubrir bajas. Si te apetece, el enlace de inscripción aparecerá aquí en cuanto la prueba esté creada:</p>
 <!-- Sustituir href por el enlace de inscripción de Play Console y quitar la clase apagado -->
-<a class="boton apagado" href="#testers" aria-disabled="true">APUNTARSE A LA PRUEBA CERRADA — PRONTO</a>
-<p class="nota">La beta empezará en países hispanohablantes, en la categoría Estrategia.</p>
+<a class="boton apagado" href="#testers" aria-disabled="true" data-es="APUNTARSE A LA PRUEBA CERRADA — PRONTO" data-en="JOIN THE CLOSED TEST — COMING SOON">APUNTARSE A LA PRUEBA CERRADA — PRONTO</a>
+<p class="nota" data-es="La beta empezará en países hispanohablantes, en la categoría Estrategia." data-en="The beta will start in Spanish-speaking countries, in the Strategy category.">La beta empezará en países hispanohablantes, en la categoría Estrategia.</p>
 </section>
 
 <section id="privacidad">
-<h2>Privacidad</h2>
-<p><em>Borrador honesto, pendiente de la versión definitiva al publicar.</em></p>
-<p>Dungeon Battlegrounds se juega sin cuenta y <strong>sin servidor propio</strong>: tu progreso se guarda solo en tu dispositivo. Hoy no hay telemetría ni se recogen datos personales para jugar.</p>
-<p>La monetización aprobada es sencilla y sin vender poder: un <strong>vídeo recompensa opcional una vez al día</strong> por 50 <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> (nunca obligatorio), la opción de reclamar esas 50 diarias sin vídeo pagando 1 € una sola vez y para siempre, un pack de marcos de carta y un pase de 4,99 € con marcos y el diario sin vídeo. Nada de energía ni ventajas dentro de la partida.</p>
-<p>Cuando el vídeo, los pagos o la analítica agregada con consentimiento estén activos, esta página dirá exactamente qué servicios se usan y qué datos tratan, y la ficha de Google Play lo declarará igual.</p>
+<h2 data-es="Privacidad" data-en="Privacy">Privacidad</h2>
+<p data-es="&lt;em&gt;Borrador honesto, pendiente de la versión definitiva al publicar.&lt;/em&gt;" data-en="&lt;em&gt;Honest draft, pending the final version at launch.&lt;/em&gt;"><em>Borrador honesto, pendiente de la versión definitiva al publicar.</em></p>
+<p data-es="Dungeon Battlegrounds se juega sin cuenta y &lt;strong&gt;sin servidor propio&lt;/strong&gt;: tu progreso se guarda solo en tu dispositivo. Hoy no hay telemetría ni se recogen datos personales para jugar." data-en="Dungeon Battlegrounds is played without an account and &lt;strong&gt;with no server of our own&lt;/strong&gt;: your progress is saved only on your device. Today there is no telemetry and no personal data is collected to play.">Dungeon Battlegrounds se juega sin cuenta y <strong>sin servidor propio</strong>: tu progreso se guarda solo en tu dispositivo. Hoy no hay telemetría ni se recogen datos personales para jugar.</p>
+<p data-es="La monetización aprobada es sencilla y sin vender poder: un &lt;strong&gt;vídeo recompensa opcional una vez al día&lt;/strong&gt; por 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt; (nunca obligatorio), la opción de reclamar esas 50 diarias sin vídeo pagando 1 € una sola vez y para siempre, un pack de marcos de carta y un pase de 4,99 € con marcos y el diario sin vídeo. Nada de energía ni ventajas dentro de la partida." data-en="The approved monetisation is simple and sells no power: an &lt;strong&gt;optional rewarded video once a day&lt;/strong&gt; for 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt; (never mandatory), the option to claim those daily 50 without the video by paying €1 once and forever, a card frame pack and a €4.99 pass with frames and the daily claim without video. No energy and no in-run advantages.">La monetización aprobada es sencilla y sin vender poder: un <strong>vídeo recompensa opcional una vez al día</strong> por 50 <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> (nunca obligatorio), la opción de reclamar esas 50 diarias sin vídeo pagando 1 € una sola vez y para siempre, un pack de marcos de carta y un pase de 4,99 € con marcos y el diario sin vídeo. Nada de energía ni ventajas dentro de la partida.</p>
+<p data-es="Cuando el vídeo, los pagos o la analítica agregada con consentimiento estén activos, esta página dirá exactamente qué servicios se usan y qué datos tratan, y la ficha de Google Play lo declarará igual." data-en="When the video, payments or consent-based aggregate analytics are active, this page will say exactly which services are used and what data they handle, and the Google Play listing will declare the same.">Cuando el vídeo, los pagos o la analítica agregada con consentimiento estén activos, esta página dirá exactamente qué servicios se usan y qué datos tratan, y la ficha de Google Play lo declarará igual.</p>
 </section>
 </main>
-<footer>Dungeon Battlegrounds — un juego de <strong>Bravok</strong>, hecho en Godot. Wiki en construcción.</footer>
+<footer data-es="Dungeon Battlegrounds — un juego de &lt;strong&gt;Bravok&lt;/strong&gt;, hecho en Godot. Wiki en construcción." data-en="Dungeon Battlegrounds — a game by &lt;strong&gt;Bravok&lt;/strong&gt;, made in Godot. Wiki under construction.">Dungeon Battlegrounds — un juego de <strong>Bravok</strong>, hecho en Godot. Wiki en construcción.</footer>
+<script>
+/* ES/EN: ?lang= gana; si no, preferencia guardada (localStorage);
+   si no hay, idioma del navegador (es -> ES, otro -> EN). */
+(function(){
+var T={es:"Dungeon Battlegrounds \u2014 Auto-battler de mazmorra",en:"Dungeon Battlegrounds \u2014 Dungeon auto-battler"},M={es:"Dungeon Battlegrounds: construye tu equipo de 5 cartas, desciende 4 pisos de mazmorra y derrota al jefe final. 15 h\u00e9roes, 11 razas, 359 cartas. Todo PvE.",en:"Dungeon Battlegrounds: build your team of 5 cards, descend 4 dungeon floors and defeat the final boss. 15 heroes, 11 races, 359 cards. All PvE."};
+function pick(){var q=new URLSearchParams(location.search).get('lang');
+ if(q==='es'||q==='en')return q;
+ try{var s=localStorage.getItem('db-lang');if(s==='es'||s==='en')return s;}catch(e){}
+ return (navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en';}
+function apply(l){
+ document.documentElement.lang=l;document.title=T[l];
+ var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',M[l]);
+ document.querySelectorAll('[data-es]').forEach(function(el){el.innerHTML=el.dataset[l];});
+ document.querySelectorAll('[data-ph-es]').forEach(function(el){el.placeholder=el.dataset['ph'+(l==='es'?'Es':'En')];});
+ document.querySelectorAll('[data-aria-es]').forEach(function(el){el.setAttribute('aria-label',el.dataset['aria'+(l==='es'?'Es':'En')]);});
+ document.querySelectorAll('[data-alt-es]').forEach(function(el){el.alt=el.dataset['alt'+(l==='es'?'Es':'En')];});
+ document.querySelectorAll('a[href]').forEach(function(a){
+  var h=a.getAttribute('href');
+  var mm=h.match(/^(index\.html|compendio\.html)(\?[^#]*)?(#.*)?$/);
+  if(mm)a.setAttribute('href',mm[1]+'?lang='+l+(mm[3]||''));});
+ document.querySelectorAll('.langsel button').forEach(function(b){
+  b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
+ try{localStorage.setItem('db-lang',l);}catch(e){}
+ try{var u=new URL(location.href);u.searchParams.set('lang',l);
+  history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(e){}
+ window.__lang=l;
+}
+document.querySelectorAll('.langsel button').forEach(function(b){
+ b.addEventListener('click',function(){apply(b.dataset.lang);});});
+apply(pick());
+})();
+</script>
 </body>
 </html>
