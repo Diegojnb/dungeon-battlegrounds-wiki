@@ -49,7 +49,7 @@ a{color:var(--acento)}
 <body>
 <header><nav>
 <span class="marca">DUNGEON BATTLEGROUNDS</span>
-<a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
+<a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="retiradas.html" data-es="Cartas retiradas" data-en="Retired cards">Cartas retiradas</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
 <a href="#novedades" data-es="Novedades" data-en="News">Novedades</a><a href="#testers" data-es="Testers" data-en="Testers">Testers</a><a href="#privacidad" data-es="Privacidad" data-en="Privacy">Privacidad</a>
 <span class="langsel" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></nav></header>
 <main>
@@ -212,7 +212,7 @@ function apply(l){
  document.querySelectorAll('[data-alt-es]').forEach(function(el){el.alt=el.dataset['alt'+(l==='es'?'Es':'En')];});
  document.querySelectorAll('a[href]').forEach(function(a){
   var h=a.getAttribute('href');
-  var mm=h.match(/^(index\.html|compendio\.html)(\?[^#]*)?(#.*)?$/);
+  var mm=h.match(/^(index\.html|compendio\.html|retiradas\.html)(\?[^#]*)?(#.*)?$/);
   if(mm)a.setAttribute('href',mm[1]+'?lang='+l+(mm[3]||''));});
  document.querySelectorAll('.langsel button').forEach(function(b){
   b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
