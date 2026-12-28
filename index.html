@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dungeon Battlegrounds — Auto-battler de mazmorra</title>
-<meta name="description" content="Dungeon Battlegrounds: construye tu equipo de 5 cartas, desciende 4 pisos de mazmorra y derrota al jefe final. 15 héroes, 11 razas, 359 cartas. Todo PvE.">
+<title>Dungeon Battlegrounds — Auto-battler de mazmorra</title><meta name="theme-color" content="#0d1220"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta property="og:image" content="https://diegojnb.github.io/dungeon-battlegrounds-wiki/icon-512.png">
+<meta name="description" content="Dungeon Battlegrounds: construye tu equipo de 5 cartas, desciende 4 pisos de mazmorra y derrota al jefe final. 15 héroes, 11 razas, 276 cartas. Todo PvE.">
 <style>
 :root{--fondo:#0d1220;--panel:#161e33;--borde:#c9a227;--texto:#f2e8c9;--suave:#b8c0d8;--acento:#ffd75e}
 *{box-sizing:border-box}body{margin:0;background:var(--fondo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
@@ -68,7 +68,7 @@ a{color:var(--acento)}
 <div class="cifras">
 <div class="cifra" data-es="&lt;b&gt;15&lt;/b&gt;héroes con árbol propio" data-en="&lt;b&gt;15&lt;/b&gt;heroes with their own tree"><b>15</b>héroes con árbol propio</div>
 <div class="cifra" data-es="&lt;b&gt;11&lt;/b&gt;razas, 5 por partida" data-en="&lt;b&gt;11&lt;/b&gt;races, 5 per run"><b>11</b>razas, 5 por partida</div>
-<div class="cifra" data-es="&lt;b&gt;359&lt;/b&gt;cartas" data-en="&lt;b&gt;359&lt;/b&gt;cards"><b>359</b>cartas</div>
+<div class="cifra" data-es="&lt;b&gt;276&lt;/b&gt;cartas" data-en="&lt;b&gt;276&lt;/b&gt;cards"><b>276</b>cartas</div>
 <div class="cifra" data-es="&lt;b&gt;4&lt;/b&gt;pisos con jefe propio" data-en="&lt;b&gt;4&lt;/b&gt;floors with their own boss"><b>4</b>pisos con jefe propio</div>
 </div>
 <p data-es="Cada expedición sortea 5 razas de las 11, así que ninguna partida se juega igual. Las cartas épicas y legendarias son el núcleo de cada build; las comunes y raras te ayudan a llegar a ellas. Se juega en apaisado, en móvil girado y en PC." data-en="Each expedition draws 5 of the 11 races, so no two runs play the same. Epic and legendary cards are the core of every build; commons and rares help you reach them. Played in landscape, on a rotated phone and on PC.">Cada expedición sortea 5 razas de las 11, así que ninguna partida se juega igual. Las cartas épicas y legendarias son el núcleo de cada build; las comunes y raras te ayudan a llegar a ellas. Se juega en apaisado, en móvil girado y en PC.</p>
@@ -135,6 +135,7 @@ a{color:var(--acento)}
 <section id="novedades">
 <h2 data-es="Novedades" data-en="News">Novedades</h2>
 <p class="novedad" data-es="&lt;strong&gt;v0.433 — La tienda y el compendio ya se leen enteros en inglés&lt;/strong&gt;" data-en="&lt;strong&gt;v0.433 — The shop and the compendium now read fully in English&lt;/strong&gt;"><strong>v0.433 — La tienda y el compendio ya se leen enteros en inglés</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.436 — 276 cartas: pool más concentrado y triples más a mano&lt;/strong&gt;" data-en="&lt;strong&gt;v0.436 — 276 cards: a tighter pool and triples within reach&lt;/strong&gt;"><strong>v0.436 — 276 cartas: pool más concentrado y triples más a mano</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.435 — Al abrir el juego por primera vez eliges español o inglés, y todo se lee entero en tu idioma&lt;/strong&gt;" data-en="&lt;strong&gt;v0.435 — On first launch you pick Spanish or English, and everything reads fully in your language&lt;/strong&gt;"><strong>v0.435 — Al abrir el juego por primera vez eliges español o inglés, y todo se lee entero en tu idioma</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.434 — El tutorial y las pantallas comunes ya se leen enteros en inglés&lt;/strong&gt;" data-en="&lt;strong&gt;v0.434 — The tutorial and common screens now read fully in English&lt;/strong&gt;"><strong>v0.434 — La tienda y el compendio ya se leen enteros en inglés</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.432 — La intro pintada sale una vez para quien ya jugaba antes de que existiera y tras un minuto sin tocar en el menú&lt;/strong&gt;" data-en="&lt;strong&gt;v0.432 — The painted intro plays once for players from before it existed and after a minute idle on the menu&lt;/strong&gt;"><strong>v0.432 — La intro pintada sale una vez para quien ya jugaba antes de que existiera y tras un minuto sin tocar en el menú</strong></p>
@@ -196,7 +197,7 @@ a{color:var(--acento)}
 /* ES/EN: ?lang= gana; si no, preferencia guardada (localStorage);
    si no hay, idioma del navegador (es -> ES, otro -> EN). */
 (function(){
-var T={es:"Dungeon Battlegrounds \u2014 Auto-battler de mazmorra",en:"Dungeon Battlegrounds \u2014 Dungeon auto-battler"},M={es:"Dungeon Battlegrounds: construye tu equipo de 5 cartas, desciende 4 pisos de mazmorra y derrota al jefe final. 15 h\u00e9roes, 11 razas, 359 cartas. Todo PvE.",en:"Dungeon Battlegrounds: build your team of 5 cards, descend 4 dungeon floors and defeat the final boss. 15 heroes, 11 races, 359 cards. All PvE."};
+var T={es:"Dungeon Battlegrounds \u2014 Auto-battler de mazmorra",en:"Dungeon Battlegrounds \u2014 Dungeon auto-battler"},M={es:"Dungeon Battlegrounds: construye tu equipo de 5 cartas, desciende 4 pisos de mazmorra y derrota al jefe final. 15 h\u00e9roes, 11 razas, 276 cartas. Todo PvE.",en:"Dungeon Battlegrounds: build your team of 5 cards, descend 4 dungeon floors and defeat the final boss. 15 heroes, 11 races, 276 cards. All PvE."};
 function pick(){var q=new URLSearchParams(location.search).get('lang');
  if(q==='es'||q==='en')return q;
  try{var s=localStorage.getItem('db-lang');if(s==='es'||s==='en')return s;}catch(e){}
