@@ -44,14 +44,51 @@ a{color:var(--acento)}
 .langsel{margin-left:auto;display:flex;gap:.25rem}
 .langsel button{background:var(--panel);color:var(--suave);border:1px solid var(--borde);border-radius:6px;padding:.25rem .6rem;font-weight:800;cursor:pointer;font:inherit}
 .langsel button[aria-pressed="true"]{background:var(--borde);color:#141414}
+
+/*438 fondo mazmorra, logo puerta, lateral y secciones cerrables*/
+html{overflow-x:clip}
+body{background:linear-gradient(rgba(8,11,20,.88),rgba(8,11,20,.94)),url("img/fondo-mazmorra.webp") center/cover fixed no-repeat #0d1220;overflow-x:clip}
+main{background:rgba(10,14,24,.66);border-left:1px solid rgba(201,162,39,.28);border-right:1px solid rgba(201,162,39,.28)}
+img{max-width:100%}
+nav .marca{display:inline-flex;align-items:center;gap:.55rem}
+.logo-puerta{width:40px;height:40px;border-radius:9px;border:1px solid var(--borde);object-fit:cover;flex:none}
+[hidden]{display:none!important}
+section,h2,h3{scroll-margin-top:var(--cabecera,88px)}
+.cabecera-colapsable{background:rgba(22,30,51,.9);border:1px solid #2a3554;border-radius:10px;padding:.15rem .8rem;margin:1.2rem 0 .8rem}
+.seccion-toggle{display:flex;align-items:center;gap:.6rem;width:100%;min-height:44px;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;padding:.3rem 0}
+.seccion-toggle:focus-visible,.filtros-toggle:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.seccion-chevron{margin-left:auto;flex:none;transition:transform .18s ease}
+.seccion-toggle[aria-expanded="false"] .seccion-chevron,.filtros-toggle[aria-expanded="false"] .seccion-chevron{transform:rotate(-90deg)}
+.filtros-toggle{display:none}
+.con-lateral{display:grid;grid-template-columns:280px minmax(0,1fr);gap:1.4rem;align-items:start}
+.contenido{min-width:0}
+.lateral{position:sticky;top:var(--cabecera,84px);max-height:calc(100vh - var(--cabecera,84px) - 16px);overflow:auto;background:rgba(22,30,51,.95);border:1px solid #2a3554;border-radius:12px;padding:1rem}
+.lateral-titulo{margin:.1rem 0 .6rem;font-size:1.25rem}
+.lateral-label{display:block;font-weight:700;color:var(--acento);margin:.8rem 0 .25rem}
+.lateral input,.lateral select{width:100%;margin:0}
+.lateral .filtro-razas{flex-direction:column;flex-wrap:nowrap;align-items:stretch;margin:.4rem 0}
+.lateral .filtro-razas button{width:100%;justify-content:flex-start;text-align:left}
+@media(max-width:900px){
+.con-lateral{grid-template-columns:minmax(0,1fr)}
+.filtros-toggle{display:flex;align-items:center;gap:.6rem;width:100%;min-height:48px;margin:.8rem 0;padding:.6rem 1rem;background:rgba(22,30,51,.95);color:var(--acento);border:1px solid var(--borde);border-radius:10px;font:inherit;font-weight:800;cursor:pointer;text-align:left}
+.lateral{position:static;max-height:none;display:none}
+.lateral.abierto{display:block}
+}
+@media(max-width:640px){
+body{background-attachment:scroll;background-image:linear-gradient(rgba(8,11,20,.93),rgba(8,11,20,.96)),url("img/fondo-mazmorra.webp")}
+main{background:rgba(10,14,24,.5)}
+.logo-puerta{width:36px;height:36px}
+nav{gap:.35rem .8rem}
+}
+@media(prefers-reduced-motion:reduce){.seccion-chevron{transition:none}}
 </style>
 </head>
 <body>
 <header><nav>
-<span class="marca">DUNGEON BATTLEGROUNDS</span>
+<a class="marca" href="index.html" data-aria-es="Dungeon Battlegrounds, inicio" data-aria-en="Dungeon Battlegrounds, home" aria-label="Dungeon Battlegrounds, inicio"><img class="logo-puerta" src="img/logo-puerta.webp" alt="" width="40" height="40" aria-hidden="true"><span>DUNGEON BATTLEGROUNDS</span></a><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
 <a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="retiradas.html" data-es="Cartas retiradas" data-en="Retired cards">Cartas retiradas</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
-<a href="#novedades" data-es="Novedades" data-en="News">Novedades</a><a href="#testers" data-es="Testers" data-en="Testers">Testers</a><a href="#privacidad" data-es="Privacidad" data-en="Privacy">Privacidad</a>
-<span class="langsel" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></nav></header>
+<a href="#novedades" data-es="Novedades" data-en="News">Novedades</a><a href="#testers" data-es="Testers" data-en="Testers">Testers</a>
+<a href="tutorial.html" data-es="Tutorial" data-en="Tutorial">Tutorial</a><a href="heroes.html" data-es="Héroes y Forja" data-en="Heroes and Forge">Héroes y Forja</a><span class="langsel" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></nav></header>
 <main>
 <div class="hero">
 <h1>Dungeon Battlegrounds</h1>
@@ -135,6 +172,7 @@ a{color:var(--acento)}
 <section id="novedades">
 <h2 data-es="Novedades" data-en="News">Novedades</h2>
 <p class="novedad" data-es="&lt;strong&gt;v0.433 — La tienda y el compendio ya se leen enteros en inglés&lt;/strong&gt;" data-en="&lt;strong&gt;v0.433 — The shop and the compendium now read fully in English&lt;/strong&gt;"><strong>v0.433 — La tienda y el compendio ya se leen enteros en inglés</strong></p>
+<p class="novedad" data-es="&lt;strong&gt;v0.438 — Efectos por bloques, filtro por raza, tutorial y héroes en la wiki; Buhonero de Gemas, Señor Abisal sin penalización de pactos y escudo élfico que pega&lt;/strong&gt;" data-en="&lt;strong&gt;v0.438 — Effects in blocks, race filter, tutorial and heroes on the wiki; Gem Peddler, Abyssal Lord with no pact penalty and Elf Shield that hits&lt;/strong&gt;"><strong>v0.438 — Efectos por bloques, filtro por raza, tutorial y héroes en la wiki; Buhonero de Gemas, Señor Abisal sin penalización de pactos y escudo élfico que pega</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.437 — Arcoíris serio cuenta solo cartas vivas y su panel se lee entero&lt;/strong&gt;" data-en="&lt;strong&gt;v0.437 — Serious Rainbow counts only living cards and its panel reads in full&lt;/strong&gt;"><strong>v0.437 — Arcoíris serio cuenta solo cartas vivas y su panel se lee entero</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.436 — 276 cartas: pool más concentrado y triples más a mano&lt;/strong&gt;" data-en="&lt;strong&gt;v0.436 — 276 cards: a tighter pool and triples within reach&lt;/strong&gt;"><strong>v0.436 — 276 cartas: pool más concentrado y triples más a mano</strong></p>
 <p class="novedad" data-es="&lt;strong&gt;v0.435 — Al abrir el juego por primera vez eliges español o inglés, y todo se lee entero en tu idioma&lt;/strong&gt;" data-en="&lt;strong&gt;v0.435 — On first launch you pick Spanish or English, and everything reads fully in your language&lt;/strong&gt;"><strong>v0.435 — Al abrir el juego por primera vez eliges español o inglés, y todo se lee entero en tu idioma</strong></p>
@@ -185,15 +223,108 @@ a{color:var(--acento)}
 <p class="nota" data-es="La beta empezará en países hispanohablantes, en la categoría Estrategia." data-en="The beta will start in Spanish-speaking countries, in the Strategy category.">La beta empezará en países hispanohablantes, en la categoría Estrategia.</p>
 </section>
 
-<section id="privacidad">
-<h2 data-es="Privacidad" data-en="Privacy">Privacidad</h2>
-<p data-es="&lt;em&gt;Borrador honesto, pendiente de la versión definitiva al publicar.&lt;/em&gt;" data-en="&lt;em&gt;Honest draft, pending the final version at launch.&lt;/em&gt;"><em>Borrador honesto, pendiente de la versión definitiva al publicar.</em></p>
-<p data-es="Dungeon Battlegrounds se juega sin cuenta y &lt;strong&gt;sin servidor propio&lt;/strong&gt;: tu progreso se guarda solo en tu dispositivo. Hoy no hay telemetría ni se recogen datos personales para jugar." data-en="Dungeon Battlegrounds is played without an account and &lt;strong&gt;with no server of our own&lt;/strong&gt;: your progress is saved only on your device. Today there is no telemetry and no personal data is collected to play.">Dungeon Battlegrounds se juega sin cuenta y <strong>sin servidor propio</strong>: tu progreso se guarda solo en tu dispositivo. Hoy no hay telemetría ni se recogen datos personales para jugar.</p>
-<p data-es="La monetización aprobada es sencilla y sin vender poder: un &lt;strong&gt;vídeo recompensa opcional una vez al día&lt;/strong&gt; por 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;esquirlas&quot; title=&quot;esquirlas&quot;&gt; (nunca obligatorio), la opción de reclamar esas 50 diarias sin vídeo pagando 1 € una sola vez y para siempre, un pack de marcos de carta y un pase de 4,99 € con marcos y el diario sin vídeo. Nada de energía ni ventajas dentro de la partida." data-en="The approved monetisation is simple and sells no power: an &lt;strong&gt;optional rewarded video once a day&lt;/strong&gt; for 50 &lt;img class=&quot;esq&quot; src=&quot;img/esquirla.png&quot; alt=&quot;shards&quot; title=&quot;shards&quot;&gt; (never mandatory), the option to claim those daily 50 without the video by paying €1 once and forever, a card frame pack and a €4.99 pass with frames and the daily claim without video. No energy and no in-run advantages.">La monetización aprobada es sencilla y sin vender poder: un <strong>vídeo recompensa opcional una vez al día</strong> por 50 <img class="esq" src="img/esquirla.png" alt="esquirlas" title="esquirlas"> (nunca obligatorio), la opción de reclamar esas 50 diarias sin vídeo pagando 1 € una sola vez y para siempre, un pack de marcos de carta y un pase de 4,99 € con marcos y el diario sin vídeo. Nada de energía ni ventajas dentro de la partida.</p>
-<p data-es="Cuando el vídeo, los pagos o la analítica agregada con consentimiento estén activos, esta página dirá exactamente qué servicios se usan y qué datos tratan, y la ficha de Google Play lo declarará igual." data-en="When the video, payments or consent-based aggregate analytics are active, this page will say exactly which services are used and what data they handle, and the Google Play listing will declare the same.">Cuando el vídeo, los pagos o la analítica agregada con consentimiento estén activos, esta página dirá exactamente qué servicios se usan y qué datos tratan, y la ficha de Google Play lo declarará igual.</p>
-</section>
+
 </main>
 <footer data-es="Dungeon Battlegrounds — un juego de &lt;strong&gt;Bravok&lt;/strong&gt;, hecho en Godot. Wiki en construcción." data-en="Dungeon Battlegrounds — a game by &lt;strong&gt;Bravok&lt;/strong&gt;, made in Godot. Wiki under construction.">Dungeon Battlegrounds — un juego de <strong>Bravok</strong>, hecho en Godot. Wiki en construcción.</footer>
+<script>
+/*438: secciones cerrables (button + aria-expanded, estado en localStorage)
+   y filtros laterales colapsables en móvil. Sin JS, todo queda visible. */
+(function(){
+"use strict";
+var PAGE="index",units=[];
+function slug(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+function makeUnit(heading,bodies,opts){
+ opts=opts||{};
+ var id=opts.id||heading.id||slug(heading.textContent);
+ var key="db-wiki-open:"+PAGE+":"+id,stored=null;
+ try{stored=localStorage.getItem(key);}catch(e){}
+ var userOpen=stored===null?!!opts.open:stored==="1";
+ var btn=document.createElement("button");
+ btn.type="button";btn.className="seccion-toggle";
+ var label=document.createElement("span");label.className="seccion-titulo";
+ if(heading.hasAttribute("data-es")){
+  label.setAttribute("data-es",heading.getAttribute("data-es"));
+  label.setAttribute("data-en",heading.getAttribute("data-en")||"");
+  heading.removeAttribute("data-es");heading.removeAttribute("data-en");}
+ label.textContent=heading.textContent.trim();
+ var chev=document.createElement("span");
+ chev.className="seccion-chevron";chev.setAttribute("aria-hidden","true");
+ chev.textContent="\u25BE";
+ btn.appendChild(label);btn.appendChild(chev);
+ heading.textContent="";heading.appendChild(btn);
+ heading.classList.add("cabecera-colapsable");
+ var ids=[];
+ bodies.forEach(function(el,i){
+  if(!el.id)el.id=id+"-cuerpo"+(bodies.length>1?"-"+(i+1):"");
+  ids.push(el.id);});
+ btn.setAttribute("aria-controls",ids.join(" "));
+ var unit={id:id,heading:heading,bodies:bodies,btn:btn,
+  container:opts.container||null,filterable:!!opts.filterable};
+ unit.setOpen=function(open,persist){
+  btn.setAttribute("aria-expanded",open?"true":"false");
+  bodies.forEach(function(el){el.hidden=!open;});
+  if(persist){userOpen=open;
+   try{localStorage.setItem(key,open?"1":"0");}catch(e){}}};
+ unit.adoptOpen=function(){userOpen=true;unit.setOpen(true,false);};
+ unit.restore=function(){
+  if(unit.container)unit.container.style.display="";
+  heading.style.display="";unit.setOpen(userOpen,false);};
+ unit.showForFilter=function(any){
+  if(unit.container)unit.container.style.display=any?"":"none";
+  else heading.style.display=any?"":"none";
+  bodies.forEach(function(el){el.hidden=!any;});
+  btn.setAttribute("aria-expanded",any?"true":"false");};
+ btn.addEventListener("click",function(){
+  unit.setOpen(btn.getAttribute("aria-expanded")!=="true",true);});
+ unit.setOpen(userOpen,false);
+ units.push(unit);return unit;
+}
+function bodiesAfter(heading){
+ var out=[],el=heading.nextElementSibling;
+ while(el){out.push(el);el=el.nextElementSibling;}
+ return out;
+}
+document.querySelectorAll("main section").forEach(function(s){
+ var h=s.querySelector("h2");if(!h)return;
+ makeUnit(h,bodiesAfter(h),{id:s.id,container:s,
+  open:s.id==="que-es"||s.id==="razas"});});
+/* Al filtrar/buscar: secciones con resultados abiertas, vacías ocultas.
+   Al limpiar: vuelve el estado guardado/elegido por la persona. */
+window.__dbSyncSections=function(filterActive){
+ units.forEach(function(u){
+  if(!u.filterable)return;
+  if(!filterActive){u.restore();return;}
+  var any=false;
+  u.bodies.forEach(function(b){
+   b.querySelectorAll(".carta,.tut-card").forEach(function(c){
+    if(c.style.display!=="none")any=true;});});
+  u.showForFilter(any);});
+};
+/* Enlace con ancla (#heroes, #forja, #pasos...): abre su sección. */
+function openFromHash(){
+ var h=location.hash.slice(1);if(!h)return;
+ var target=document.getElementById(h);
+ units.forEach(function(u){
+  if(u.id===h||u.heading.id===h||(u.container&&u.container.id===h)||
+     (target&&u.bodies.some(function(b){return b===target||b.contains(target);})))
+   u.adoptOpen();});
+}
+window.addEventListener("hashchange",openFromHash);
+openFromHash();
+/* La cabecera puede envolver a dos líneas: su altura real manda
+   en el lateral sticky y en el scroll-margin de las anclas. */
+function fitHeader(){var h=document.querySelector('header');
+ if(h&&h.offsetHeight)document.documentElement.style.setProperty(
+  '--cabecera',(h.offsetHeight+12)+'px');}
+window.addEventListener('resize',fitHeader);fitHeader();
+/* Filtros laterales: en móvil, botón que muestra/oculta el aside. */
+var ft=document.getElementById("filtros-toggle"),
+    aside=document.getElementById("filtros");
+if(ft&&aside)ft.addEventListener("click",function(){
+ var open=aside.classList.toggle("abierto");
+ ft.setAttribute("aria-expanded",open?"true":"false");});
+})();
+</script>
 <script>
 /* ES/EN: ?lang= gana; si no, preferencia guardada (localStorage);
    si no hay, idioma del navegador (es -> ES, otro -> EN). */
@@ -212,7 +343,7 @@ function apply(l){
  document.querySelectorAll('[data-alt-es]').forEach(function(el){el.alt=el.dataset['alt'+(l==='es'?'Es':'En')];});
  document.querySelectorAll('a[href]').forEach(function(a){
   var h=a.getAttribute('href');
-  var mm=h.match(/^(index\.html|compendio\.html|retiradas\.html)(\?[^#]*)?(#.*)?$/);
+  var mm=h.match(/^(index\.html|compendio\.html|retiradas\.html|tutorial\.html|heroes\.html)(\?[^#]*)?(#.*)?$/);
   if(mm)a.setAttribute('href',mm[1]+'?lang='+l+(mm[3]||''));});
  document.querySelectorAll('.langsel button').forEach(function(b){
   b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
