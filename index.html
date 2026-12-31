@@ -17,6 +17,8 @@ main{max-width:1080px;margin:auto;padding:1rem}
 .hero h1{font-size:clamp(2rem,6vw,3.4rem);margin:.2rem 0;color:var(--acento);letter-spacing:.02em}
 .hero p{font-size:clamp(1.05rem,2.5vw,1.3rem);color:var(--suave);max-width:760px;margin:.6rem auto}
 .hero img{width:100%;height:auto;border:3px solid var(--borde);border-radius:12px;margin-top:1.2rem}
+.trailer{text-align:center}
+.trailer video{display:block;width:min(100%,405px);aspect-ratio:9/16;margin:1rem auto;border:3px solid var(--borde);border-radius:12px;background:#000}
 figcaption{color:var(--suave);font-size:.92rem;margin-top:.4rem}
 section{padding:2.2rem 0;border-top:1px solid #2a3554}
 h2{color:var(--acento);font-size:1.8rem;margin-top:0}
@@ -86,7 +88,7 @@ nav{gap:.35rem .8rem}
 <body>
 <header><nav>
 <a class="marca" href="index.html" data-aria-es="Dungeon Battlegrounds, inicio" data-aria-en="Dungeon Battlegrounds, home" aria-label="Dungeon Battlegrounds, inicio"><img class="logo-puerta" src="img/logo-puerta.webp" alt="" width="40" height="40" aria-hidden="true"><span>DUNGEON BATTLEGROUNDS</span></a><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
-<a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="retiradas.html" data-es="Cartas retiradas" data-en="Retired cards">Cartas retiradas</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
+<a href="#trailer" data-es="Tráiler" data-en="Trailer">Tráiler</a><a href="#que-es" data-es="Qué es" data-en="What it is">Qué es</a><a href="#razas" data-es="Razas" data-en="Races">Razas</a><a href="#heroes" data-es="Héroes" data-en="Heroes">Héroes</a><a href="compendio.html" data-es="Compendio" data-en="Compendium">Compendio</a><a href="retiradas.html" data-es="Cartas retiradas" data-en="Retired cards">Cartas retiradas</a><a href="#forja" data-es="Forja" data-en="Forge">Forja</a>
 <a href="#novedades" data-es="Novedades" data-en="News">Novedades</a><a href="#testers" data-es="Testers" data-en="Testers">Testers</a>
 <a href="tutorial.html" data-es="Tutorial" data-en="Tutorial">Tutorial</a><a href="heroes.html" data-es="Héroes y Forja" data-en="Heroes and Forge">Héroes y Forja</a><span class="langsel" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span></nav></header>
 <main>
@@ -98,6 +100,14 @@ nav{gap:.35rem .8rem}
 <figcaption data-es="Expedición completada de verdad: Tobías y su equipo Robot tras derrotar al jefe del piso 4." data-en="A real completed expedition: Tobías and his Robot team after defeating the floor 4 boss.">Expedición completada de verdad: Tobías y su equipo Robot tras derrotar al jefe del piso 4.</figcaption>
 </figure>
 </div>
+
+<section id="trailer" class="trailer">
+<h2 data-es="Tráiler de la beta" data-en="Beta trailer">Tráiler de la beta</h2>
+<video controls playsinline preload="metadata" poster="video/anuncio-beta-poster.jpg" aria-label="Dungeon Battlegrounds beta trailer">
+<source src="video/anuncio-beta.mp4" type="video/mp4">
+</video>
+<p class="nota" data-es="Beta cerrada: objetivo 11 de enero, sujeto a revisión de Google Play." data-en="Closed beta: target January 11, subject to Google Play review.">Beta cerrada: objetivo 11 de enero, sujeto a revisión de Google Play.</p>
+</section>
 
 <section id="que-es">
 <h2 data-es="Qué es" data-en="What it is">Qué es</h2>
