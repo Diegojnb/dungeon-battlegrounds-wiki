@@ -264,7 +264,7 @@ function slug(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f
 function makeUnit(heading,bodies,opts){
  opts=opts||{};
  var id=opts.id||heading.id||slug(heading.textContent);
- var key="db-wiki-open:"+PAGE+":"+id,stored=null;
+ var key="db-wiki-open2:"+PAGE+":"+id,stored=null;
  try{stored=localStorage.getItem(key);}catch(e){}
  var userOpen=stored===null?!!opts.open:stored==="1";
  var btn=document.createElement("button");
@@ -315,7 +315,7 @@ function bodiesAfter(heading){
 document.querySelectorAll("main section").forEach(function(s){
  var h=s.querySelector("h2");if(!h)return;
  makeUnit(h,bodiesAfter(h),{id:s.id,container:s,
-  open:s.id==="que-es"||s.id==="razas"});});
+  open:s.id==="que-es"||s.id==="razas"||s.id==="galeria"||s.id==="heroes"||s.id==="trailer"});});
 /* Al filtrar/buscar: secciones con resultados abiertas, vacías ocultas.
    Al limpiar: vuelve el estado guardado/elegido por la persona. */
 window.__dbSyncSections=function(filterActive){
